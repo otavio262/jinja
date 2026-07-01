@@ -21,3 +21,5 @@ def carregar_do_arquivo():
         except (json.JSONDecodeError, FileNotFoundError):
             return []
     return []
+
+    
